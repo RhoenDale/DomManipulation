@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, sans-serif; color: antiquewhite;
+    background-image: url('https://i.pinimg.com/736x/4d/b2/16/4db216b4d14ef34ac9cc3b6aee794473.jpg');
+    margin: 0;
+    padding: 0;
+    
+}
+
+h1 { 
+    text-align: center; 
+    font-family: "Dancing Script", cursive; 
+    font-optical-sizing: auto; 
+    font-weight: 400; 
+    font-style: normal; color: #d8d659; 
+    font-size: 100px; 
+} 
+h2 { 
+    color: antiquewhite; 
+    margin-bottom: 20px; 
+    font-family: "Zilla Slab", serif; 
+    font-size: 25px; 
+    justify-items: center;
+
+}
+.container {
+    width: 70%;
+    margin: 50px auto;
+    padding: 25px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15px);
+}
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    display: flex;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+
+.form-row.three-cols {
+    grid-template-columns: 1fr 1fr 1fr;
+    display: grid;
+    gap: 40px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box; /* Include padding/border in element's total width/height */
+}
+
+/* CSS for DOM Interactivity (Focus) */
+input:focus {
+    background-color: #f7ffdd; /* Light yellow background when focused [cite: 131] */
+    outline: none;
+    box-shadow: 0 0 5px #d8d659;
+}
+
+/* CSS for validation messages (DOM Manipulation) */
+.error-border {
+    border: 2px solid red !important; /* Visual feedback for empty fields [cite: 27] */
+}
+.success-message {
+    color: #45a049;
+    background-color: #e6ffe6;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+.room-preference {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center; /* Vertically center radio buttons with text */
+}
+
+/* Adjust room preference layout to prevent spanning two columns */
+.form-row.room-preference {
+    grid-template-columns: 1fr; /* Make this row single column */
+    justify-content: center; /* Center content in the single column */
+    padding: 10px 0;
+}
+
+.submit-btn {
+    /* No need for grid-column: span 2; because the form is now flex-column */
+    width: 100%; /* Make button full width of the form (within .reservation-form flex context) */
+    max-width: 400px; /* Optional: cap the max width for better aesthetic */
+    padding: 12px;
+    background-color: #636e64;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
